@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f6f2"><meta name="description" content="روتيني - نظّم يومك وعاداتك">
+<title>روتيني | النسخة الرجالية</title>
+<style>
+:root{--bg:#f4f6f2;--surface:#fff;--ink:#202a25;--muted:#7b8981;--line:#e5ebe5;--green:#416b57;--green2:#e7f0e9;--gold:#c59a55;--shadow:0 12px 34px #23382a0c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}.app{max-width:1120px;margin:auto;padding:26px 24px 110px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:var(--green);color:white;display:grid;place-items:center;font-size:24px;font-weight:bold}.brand h1{font-size:21px;margin:0}.brand p{margin:4px 0 0;color:var(--muted);font-size:12px}.top-actions{display:flex;gap:9px}.iconbtn{border:1px solid var(--line);background:var(--surface);border-radius:13px;width:42px;height:42px;color:var(--green);font-size:18px}.welcome{background:linear-gradient(115deg,#294b3b,#52765f);border-radius:24px;padding:26px;color:white;display:flex;justify-content:space-between;align-items:center;box-shadow:var(--shadow);margin-bottom:22px}.welcome h2{margin:0 0 9px;font-size:23px}.welcome p{margin:0;color:#e1ebe3;font-size:14px}.date-pill{background:#ffffff20;border:1px solid #ffffff35;border-radius:14px;padding:12px 16px;font-size:13px}.calendar,.routine-panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow);margin-bottom:20px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.section-head h3{margin:0;font-size:17px}.month-controls{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}.month-controls button{border:0;background:var(--green2);color:var(--green);width:30px;height:30px;border-radius:10px}.days,.dates{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;text-align:center}.days span{font-size:11px;color:var(--muted);padding:7px 0}.dates button{border:0;background:transparent;color:var(--ink);height:39px;border-radius:12px;font-size:13px}.dates button.muted{color:#c2cbc4}.dates button.selected{background:var(--green);color:#fff}.dates button.today:not(.selected){outline:1px solid var(--green);color:var(--green)}.routine-panel{padding:22px}.addbtn{border:0;background:var(--green);color:white;border-radius:12px;padding:11px 16px;font-size:13px}.routine-list{display:grid;gap:11px}.routine-card{border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;align-items:center;gap:13px;background:#fff}.check{width:25px;height:25px;border:1.5px solid #c6d2c9;border-radius:9px;background:white;color:white;flex:none}.routine-card.done .check{background:var(--green);border-color:var(--green)}.routine-card.done .routine-name{text-decoration:line-through;color:#9aa59e}.routine-icon{width:42px;height:42px;border-radius:13px;background:var(--green2);display:grid;place-items:center;font-size:20px;flex:none}.routine-info{min-width:0;flex:1}.routine-name{font-size:14px;font-weight:bold}.routine-meta{font-size:11px;color:var(--muted);margin-top:5px}.card-actions{display:flex;gap:5px}.card-actions button{border:0;background:#f3f6f3;color:var(--muted);border-radius:9px;width:32px;height:32px}.empty{padding:32px 12px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:16px}.empty b{display:block;color:var(--ink);margin-bottom:8px}.bottom{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding:9px 10px calc(9px + env(safe-area-inset-bottom))}.nav{width:min(650px,100%);display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.nav button{border:0;background:transparent;color:var(--muted);border-radius:13px;padding:7px 2px;font-size:11px;display:grid;gap:5px;justify-items:center}.nav button span{font-size:19px}.nav button.active{color:var(--green);background:var(--green2);font-weight:bold}.modal-back{position:fixed;inset:0;background:#101b15a6;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal-back.show{display:flex}.modal{background:var(--surface);border-radius:22px;padding:22px;width:min(420px,100%);box-shadow:0 20px 70px #0003}.modal h3{margin:0 0 18px}.field{display:grid;gap:7px;margin-bottom:13px}.field label{font-size:12px;color:var(--muted)}.field input,.field select{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--ink);outline-color:var(--green)}.modal-actions{display:flex;gap:9px;margin-top:18px}.modal-actions button{flex:1;padding:12px;border-radius:11px;border:0}.cancel{background:#eef1ed;color:var(--ink)}.save{background:var(--green);color:white}.page-placeholder{display:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;text-align:center;min-height:220px}.page-placeholder h2{margin-top:8px}.page-placeholder p{color:var(--muted);font-size:13px}.timer-display{font-size:44px;font-weight:bold;color:var(--green);margin:25px}.timer-actions button{margin:4px}.toast{position:fixed;bottom:88px;left:50%;transform:translateX(-50%);background:#233c2d;color:white;padding:11px 17px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+@media(max-width:600px){.app{padding:18px 14px 105px}.welcome{padding:20px;border-radius:19px}.welcome h2{font-size:19px}.date-pill{font-size:11px;padding:10px}.calendar,.routine-panel{padding:16px;border-radius:18px}.routine-card{padding:11px;gap:9px}.routine-icon{width:37px;height:37px}.card-actions button{width:28px;height:30px}.section-head h3{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><div class="brand"><div class="logo">ر</div><div><h1>روتيني</h1><p>خطوة صغيرة كل يوم</p></div></div><div class="top-actions"><button class="iconbtn" id="themeBtn" aria-label="تغيير المظهر">◐</button><button class="iconbtn" id="settingsBtn" aria-label="الإعدادات">⚙</button></div></header>
+<section class="welcome"><div><h2>ابدأ يومك بتركيز 💪</h2><p>رتّب أولوياتك، والتزم بعاداتك، وتقدّم كل يوم.</p></div><div class="date-pill" id="todayLabel"></div></section>
+<main id="homePage">
+<section class="calendar"><div class="section-head"><h3>التقويم</h3><div class="month-controls"><button id="prevMonth">‹</button><strong id="monthLabel"></strong><button id="nextMonth">›</button></div></div><div class="days"><span>الأحد</span><span>الإثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span><span>السبت</span></div><div class="dates" id="calendarDates"></div></section>
+<section class="routine-panel"><div class="section-head"><h3>روتيني اليوم</h3><button class="addbtn" id="addBtn">＋ إضافة روتين</button></div><div class="routine-list" id="routineList"></div></section>
+</main>
+<section class="page-placeholder" id="otherPage"><div style="font-size:35px" id="otherIcon"></div><h2 id="otherTitle"></h2><p id="otherDesc">هذا القسم ضمن مراحل تطوير روتيني.</p><div id="timerArea" style="display:none"><div class="timer-display" id="timerDisplay">25:00</div><div class="timer-actions"><button class="addbtn" id="timerStart">ابدأ</button><button class="cancel" id="timerReset">إعادة ضبط</button></div></div></section>
+</div>
+<nav class="bottom"><div class="nav">
+<button data-page="worship"><span>☪</span>عبادة</button>
+<button data-page="care"><span>✦</span>عناية</button>
+<button data-page="home" class="active"><span>⌂</span>روتيني</button>
+<button data-page="timer"><span>◷</span>تايمر</button>
+<button data-page="quiz"><span>▤</span>اختبار</button>
+</div></nav>
+<div class="modal-back" id="modalBack"><form class="modal" id="routineForm"><h3 id="modalTitle">إضافة روتين جديد</h3><div class="field"><label for="routineName">اسم الروتين</label><input id="routineName" maxlength="70" placeholder="مثال: قراءة 10 صفحات" required></div><div class="field"><label for="routineTime">الوقت (اختياري)</label><input id="routineTime" type="time"></div><div class="field"><label for="routineIcon">الرمز</label><select id="routineIcon"><option>✓</option><option>📖</option><option>💧</option><option>🏃</option><option>💻</option><option>🧠</option><option>🕌</option><option>☕</option><option>🎯</option></select></div><div class="modal-actions"><button type="button" class="cancel" id="cancelBtn">إلغاء</button><button class="save" type="submit">حفظ الروتين</button></div></form></div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const key='routiny-men-routines-v1';
+let routines=[];try{routines=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){routines=[]}
+let editing=null, selectedDate=new Date(), viewDate=new Date(), timerSeconds=1500, timerInterval=null;
+const today=new Date(); $('todayLabel').textContent=today.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+function persist(){localStorage.setItem(key,JSON.stringify(routines))}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1900)}
+function renderRoutines(){
+const host=$('routineList');host.innerHTML='';
+if(!routines.length){host.innerHTML='<div class="empty"><b>لسه ما أضفتش روتينات</b>ابدأ بإضافة أول عادة أو مهمة عايز تتابعها.</div>';return}
+routines.forEach(item=>{
+const card=document.createElement('article');card.className='routine-card'+(item.done?' done':'');
+const check=document.createElement('button');check.className='check';check.setAttribute('aria-label','تحديد كمكتمل');check.textContent=item.done?'✓':'';
+check.addEventListener('click',()=>{item.done=!item.done;persist();renderRoutines()});
+const ico=document.createElement('div');ico.className='routine-icon';ico.textContent=item.icon||'✓';
+const info=document.createElement('div');info.className='routine-info';
+const name=document.createElement('div');name.className='routine-name';name.textContent=item.name;
+const meta=document.createElement('div');meta.className='routine-meta';meta.textContent=item.time?'موعد الروتين: '+item.time:'روتين شخصي';
+info.append(name,meta);
+const actions=document.createElement('div');actions.className='card-actions';
+const edit=document.createElement('button');edit.textContent='✎';edit.title='تعديل';edit.addEventListener('click',()=>openModal(item.id));
+const del=document.createElement('button');del.textContent='×';del.title='حذف';del.addEventListener('click',()=>{if(confirm('تحذف الروتين ده؟')){routines=routines.filter(x=>x.id!==item.id);persist();renderRoutines()}});
+actions.append(edit,del);card.append(check,ico,info,actions);host.append(card);
+});
+}
+function openModal(id){editing=id||null;$('modalTitle').textContent=editing?'تعديل الروتين':'إضافة روتين جديد';const item=routines.find(x=>x.id===editing);$('routineName').value=item?item.name:'';$('routineTime').value=item?item.time||'':'';$('routineIcon').value=item?item.icon||'✓':'✓';$('modalBack').classList.add('show');$('routineName').focus()}
+function closeModal(){$('modalBack').classList.remove('show')}
+$('addBtn').addEventListener('click',()=>openModal());$('cancelBtn').addEventListener('click',closeModal);
+$('modalBack').addEventListener('click',e=>{if(e.target===$('modalBack'))closeModal()});
+$('routineForm').addEventListener('submit',e=>{e.preventDefault();const name=$('routineName').value.trim();if(!name)return;const data={name,time:$('routineTime').value,icon:$('routineIcon').value,done:false};if(editing){const item=routines.find(x=>x.id===editing);Object.assign(item,data)}else{data.id=(Date.now().toString(36)+Math.random().toString(36).slice(2,7));routines.push(data)}persist();renderRoutines();closeModal();toast(editing?'تم تعديل الروتين':'تمت إضافة الروتين')});
+function renderCalendar(){
+const y=viewDate.getFullYear(),m=viewDate.getMonth();$('monthLabel').textContent=viewDate.toLocaleDateString('ar-EG',{month:'long',year:'numeric'});
+const first=new Date(y,m,1).getDay(),count=new Date(y,m+1,0).getDate(),prevCount=new Date(y,m,0).getDate(),host=$('calendarDates');host.innerHTML='';
+for(let i=0;i<42;i++){let day,monthOffset=0;if(i<first){day=prevCount-first+i+1;monthOffset=-1}else if(i>=first+count){day=i-first-count+1;monthOffset=1}else day=i-first+1;
+const d=new Date(y,m+monthOffset,day),b=document.createElement('button');b.textContent=day;if(monthOffset!==0)b.className='muted';if(d.toDateString()===today.toDateString())b.classList.add('today');if(d.toDateString()===selectedDate.toDateString())b.classList.add('selected');b.addEventListener('click',()=>{selectedDate=d;renderCalendar()});host.append(b)}
+}
+$('prevMonth').addEventListener('click',()=>{viewDate.setMonth(viewDate.getMonth()-1);renderCalendar()});$('nextMonth').addEventListener('click',()=>{viewDate.setMonth(viewDate.getMonth()+1);renderCalendar()});
+const pages={worship:['☪','عبادة','تابع عباداتك وأهدافك اليومية.'],care:['✦','عناية','نظّم عادات العناية الشخصية.'],quiz:['▤','اختبار','اختبر معلوماتك وتابع تقدمك.'],timer:['◷','تايمر','خصص وقتًا للتركيز والإنجاز.']};
+document.querySelectorAll('.nav button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const page=btn.dataset.page;$('homePage').style.display=page==='home'?'block':'none';$('otherPage').style.display=page==='home'?'none':'block';if(page!=='home'){$('otherIcon').textContent=pages[page][0];$('otherTitle').textContent=pages[page][1];$('otherDesc').textContent=pages[page][2];$('timerArea').style.display=page==='timer'?'block':'none'}}));
+$('themeBtn').addEventListener('click',()=>{const dark=document.body.dataset.theme!=='dark';document.body.dataset.theme=dark?'dark':'light';if(dark){document.documentElement.style.setProperty('--bg','#18221c');document.documentElement.style.setProperty('--surface','#243129');document.documentElement.style.setProperty('--ink','#edf3ee');document.documentElement.style.setProperty('--muted','#aab8ae');document.documentElement.style.setProperty('--line','#35443a');document.querySelectorAll('.routine-card').forEach(x=>x.style.background='#243129');document.querySelector('.bottom').style.background='#202c24ed')}else{['--bg','--surface','--ink','--muted','--line'].forEach((v,i)=>document.documentElement.style.removeProperty(v));document.querySelectorAll('.routine-card').forEach(x=>x.style.background='#fff');document.querySelector('.bottom').style.background='#ffffffed'}});
+$('settingsBtn').addEventListener('click',()=>toast('الإعدادات التفصيلية هتتضاف في المرحلة التالية'));
+function showTimer(){const mins=Math.floor(timerSeconds/60),secs=timerSeconds%60;$('timerDisplay').textContent=String(mins).padStart(2,'0')+':'+String(secs).padStart(2,'0')}
+$('timerStart').addEventListener('click',()=>{if(timerInterval){clearInterval(timerInterval);timerInterval=null;$('timerStart').textContent='استكمال';return}$('timerStart').textContent='إيقاف مؤقت';timerInterval=setInterval(()=>{if(timerSeconds>0){timerSeconds--;showTimer()}else{clearInterval(timerInterval);timerInterval=null;$('timerStart').textContent='ابدأ';toast('انتهى وقت التركيز!')}},1000)});
+$('timerReset').addEventListener('click',()=>{clearInterval(timerInterval);timerInterval=null;timerSeconds=1500;showTimer();$('timerStart').textContent='ابدأ'});
+renderCalendar();renderRoutines();
+})();
+</script>
+</body></html>
